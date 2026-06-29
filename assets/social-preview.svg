@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">api-breaking-change-doctor</title>
+  <desc id="desc">CLI checker for API breaking change documentation quality</desc>
+  <rect width="1200" height="630" fill="#111827"/>
+  <circle cx="1030" cy="120" r="220" fill="#ef4444" opacity="0.24"/>
+  <circle cx="150" cy="520" r="240" fill="#06b6d4" opacity="0.18"/>
+  <text x="80" y="165" fill="#fca5a5" font-family="Arial, Helvetica, sans-serif" font-size="32" font-weight="700">zero-dependency CLI</text>
+  <text x="80" y="260" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="76" font-weight="800">api-breaking-change-doctor</text>
+  <text x="84" y="340" fill="#e5e7eb" font-family="Arial, Helvetica, sans-serif" font-size="31">Audit versioning, deprecation, migration guides, changelogs, SDK impact, and governance</text>
+  <rect x="80" y="415" width="1030" height="86" rx="18" fill="#0f172a" stroke="#475569"/>
+  <text x="116" y="469" fill="#67e8f9" font-family="Menlo, Consolas, monospace" font-size="29">npx api-breaking-change-doctor docs/breaking-changes.md</text>
+</svg>
